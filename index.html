@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chimi Wangmo | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+
+<script>
+function toggleReadMore() {
+  const more = document.getElementById('more-about');
+  const btn = document.getElementById('read-more-btn');
+  if (more.style.display === 'none') {
+    more.style.display = 'block';
+    btn.textContent = 'Read Less...';
+  } else {
+    more.style.display = 'none';
+    btn.textContent = 'Read More...';
+  }
+}
+
+function toggleMode() {
+  const body = document.body;
+  const btn = document.getElementById('mode-toggle');
+  body.classList.toggle('dark-mode');
+  if (body.classList.contains('dark-mode')) {
+    btn.textContent = '☀️ Light Mode';
+  } else {
+    btn.textContent = '🌙 Dark Mode';
+  }
+}
+</script>
+
+<body>
+
+  
+  <header>
+    <header>
+        <nav>
+            <button id="mode-toggle" onclick="toggleMode()">🌙 Dark Mode</button>
+        </nav>
+    </header>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Chimi Wangmo</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section id="home" class="section home">
+    <img src="image/profile.png" alt="Profile picture of Chimi Wangmo" class="profile-pic">
+    <h1>Chimi Wangmo</h1>
+    <p class="tagline">ICT Educator & Aspiring Full-Stack Developer</p>
+    
+    <div class="socials">
+      <a href="tel:17418764">
+
+      </a>
+    </div>
+  </section>
+
+ 
+  <section id="about" class="section card-section">
+  <h2>About Me</h2>
+  <p>
+    I am <strong>Chimi Wangmo</strong>, an ICT educator and aspiring full-stack developer from Bhutan.  
+    I specialize in designing and developing innovative digital solutions that enhance learning and foster engagement.
+  </p>
+  <div id="more-about" style="display:none;">
+    <p>
+      My professional focus includes software development, problem-solving, and leveraging technology for meaningful impact.  
+      I value independence, continuous learning, and creating solutions that are both functional and elegant.
+    </p>
+  </div>
+  <button id="read-more-btn" onclick="toggleReadMore()">Read More...</button>
+</section>
+
+<section id="education" class="section card-section">
+    <h2>Education</h2>
+    <ul>
+        <li><strong>B.Ed in IT</strong> – Samtse College of Education (2023 – Present)</li>
+        <li><strong>High School</strong> – Kelki Higher Secondary School (2022 – 2022)</li>
+    </ul>
+</section>
+
+
+  <section id="skills" class="section card-section">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div>
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>Web Development: HTML, CSS, JavaScript</li>
+          <li>Programming: Python, C++</li>
+          <li>Database Management & SQL</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Professional Skills</h3>
+        <ul>
+          <li>Team Collaboration & Leadership</li>
+          <li>Effective Communication</li>
+          <li>Creative Problem-Solving</li>
+          <li>Project Planning & Execution</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="projects" class="section card-section">
+    <h2>Projects</h2>
+    
+    
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>
+       Showcasing my html and css skills by creating a personal website.
+      </p>
+      
+    </div>
+  </section>
+
+ 
+  <section id="contact" class="section card-section">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:08230107.sce@rub.edu.bt">08230107.sce@rub.edu.bt</a></p>
+    <p>Phone: +975 17418764</p>
+    <p>Location: Samtse, Bhutan</p>
+
+    <form action="mailto:rinchentshering2002@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Chimi Wangmo | All rights reserved.</p>
+    <div class="socials">
+      <a href="tel:17418764">
+        
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
